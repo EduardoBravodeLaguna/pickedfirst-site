@@ -58,6 +58,10 @@ td.good{color:var(--green);font-weight:600}
 .cta h2{color:#fff;margin:0 0 10px;font-size:28px}
 .cta p{color:#d4e6dc;margin:0 0 20px}
 .cta .btn{background:#f6f3ec;color:var(--green) !important}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.cta .btn.ghost{background:transparent;color:#fff !important;border:1px solid rgba(255,255,255,.6)}
+.cta .btn.ghost:hover{background:rgba(255,255,255,.12)}
+.cta p.alt{margin:16px 0 0;font-size:15px}.cta p.alt a{color:#fff}
 footer{padding:36px 0 48px;font-size:14px;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{color:var(--muted)}
@@ -122,16 +126,17 @@ footer a{color:var(--muted)}
 <p>No brand paid to be included, and we are not affiliated with any brand or store named here.</p>
 
 <div class="cta">
-  <h2>Does ChatGPT recommend your store?</h2>
-  <p>Send us your store URL and your top 3 products. We'll test the questions your buyers ask and email you the results within 48 hours. Free, no call needed.</p>
-  <a class="btn" href="mailto:eduardo@bepickedfirst.com?subject=Free%20AI%20visibility%20check&amp;body=Store%20URL%3A%20%0ATop%203%20products%3A%20">Email us for a free check</a>
+  <h2>Want to be one of the 3 pilot brands?</h2>
+  <p>Try it free on one product for 30 days. Send me your store URL and the product you'd like to try: I record what ChatGPT says on day 0, fix what's in your control, and re-test on day 30. I'll reply within a day. No call needed.</p>
+  <div class="cta-row"><a class="btn" href="mailto:eduardo@bepickedfirst.com?subject=Free%2030-day%20pilot&amp;body=Store%20URL%3A%20%0AProduct%20to%20try%3A%20">Email me about the pilot</a><a class="btn ghost" href="/pilot/">How the pilot works</a></div>
+  <p class="alt">Prefer a quick snapshot first? <a href="mailto:eduardo@bepickedfirst.com?subject=Free%20AI%20visibility%20check&amp;body=Store%20URL%3A%20%0ATop%203%20products%3A%20">Ask for a free check</a> of your top 3 products instead.</p>
   <p class="mailline">Or write to <b>eduardo@bepickedfirst.com</b><button type="button" class="copy" data-copy="eduardo@bepickedfirst.com">Copy email</button></p>
 </div>
 </article>
 </main>
 <footer>
   <div class="wrap">
-    <span>© 2026 PickedFirst · <a href="/">Home</a> · <a href="/study/">Study</a> · <a href="/sample-report/">Sample report</a></span>
+    <span>© 2026 PickedFirst · <a href="/">Home</a> · <a href="/study/">Study</a> · <a href="/sample-report/">Sample report</a> · <a href="/pilot/">Free pilot</a> · <a href="/access/">Access</a></span>
     <span>AI shopping visibility for independent Shopify brands</span>
   </div>
 </footer>
